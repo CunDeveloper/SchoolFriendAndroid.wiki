@@ -1,14 +1,14 @@
 Consider the following code:
  
-public class SampleActivity extends Activity {
+********public class SampleActivity extends Activity {********
 
-  private final Handler mLeakyHandler = new Handler() {
-    @Override
-    public void handleMessage(Message msg) {
-      // ... 
-    }
-  }
-}
+  ********private final Handler mLeakyHandler = new Handler() {********
+    ********@Override********
+    ********public void handleMessage(Message msg) {********
+      ********// ... ********
+    ********}********
+  ********}********
+********}********
 While not readily obvious, this code can cause cause a massive memory leak. Android Lint will give the following warning:
 
 In Android, Handler classes should be static or leaks might occur.
