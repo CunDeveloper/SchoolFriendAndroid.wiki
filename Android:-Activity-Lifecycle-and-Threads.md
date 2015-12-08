@@ -3,7 +3,6 @@ Android is allowed to destroy your activity at anytime. Also a configuration cha
 If you use Threads in your Android program you should save them. Nothing is more annoying then having a running download, flipping the phone and finding that the download was canceled.
 
 Based on my Creating Bitmaps from the internet via Apache HttpClient example here is an Activity which saves the Thread which downloads the image and also makes sure the dialog is correctly re-created after restart.
-
 import java.io.IOException;
  
 import org.apache.http.HttpEntity;
