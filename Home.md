@@ -1,1 +1,3 @@
 Welcome to the SchoolFriendAndroid wiki!
+http://www.creativebloq.com/app-design/icon-fonts-in-apps-21410734
+font-awesome-4.5.0
