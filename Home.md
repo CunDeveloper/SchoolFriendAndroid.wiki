@@ -7,3 +7,5 @@ font-awesome-4.5.0
 + http://www.flaticon.com/free-icon/cross_59188
 
 + https://infinum.co/the-capsized-eight/articles/top-5-android-libraries-every-android-developer-should-know-about
+
++ https://github.com/vincentbrison/android-easy-cache
